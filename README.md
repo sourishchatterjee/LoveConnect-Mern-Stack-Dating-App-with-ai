@@ -1,0 +1,1 @@
+This is a feature-rich dating application inspired by apps like Tinder and Bumble. It allows users to find potential matches based on location and preferences, swipe to like or dislike, and chat once a mutual match is created.
